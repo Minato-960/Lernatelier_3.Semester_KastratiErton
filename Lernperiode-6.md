@@ -75,9 +75,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Mit Bartosz mehrere Projekte ausdenken(Brainstorming).
-- [ ] Mit Bartosz ein Projekt wählen.
-- [ ] Das Projekt durchplanen.
+- [x] Mit Bartosz mehrere Projekte ausdenken(Brainstorming).
+- [x] Mit Bartosz ein Projekt wählen.
+- [x] Das Projekt durchplanen.
 
 
 #### Tagesreflexion
@@ -88,12 +88,61 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
-
+Bartosz und ich haben uns für ein Minecraft Projekt entschieden. Wir haben das meiste durchgeplant und ein einem Dokument niedergeschrieben.
 
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
+
+### Planung 30.10.2026
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [x] Eine Slotmachine wählen und in Blockbench als Projekt speichern.
+- [x] Die Slotmachine Textur bearbeiten.
+- [x] Ideen sammeln wie die UI aussehen sollte.
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+
+Das .gltf model in Blockbench einfügen war erstaunlich schwer da das heruntergeladene Model alt war und die Software es als nicht kompatibel gefunden hatte oder es mir überhaupt anzeigen lassen. Mithilfe von KI wurde das Model auf die neue Version geschrieben was es mir vereinfachte das Model dann in Blockbench einzufügen und die Textur zu bearbeiten. Für eine UI konnte ich schon ein Paar Ideen sammeln jedoch bin ich mir noch nicht einig und muss es mit meinem Arbeitspartner noch bestimmen.
+
+### Planung 06.11.2026
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [ ] ...
+- [ ] ...
+- [ ] ...
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+
+...Text...
 
 ## Lernperiode Reflexion
 <!--
