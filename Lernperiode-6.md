@@ -156,9 +156,34 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...
-- [ ] ...
-- [ ] ...
+- [X] Das Modell im Code einbetten.
+- [X] Das Objekt in Minecraft funktionstüchtig machen.
+- [ ] Ein UI für das Objekt erstellen.
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+
+Ich habe das Objekt mit Bartosz in den Code eingefügt und es funktioniert in Minecraft. Das einzige Problem war das Objekt im Code so einzufügen sodass es im Spiel nicht verbuggt oder ohne Textur ist.
+
+### Planung 27.11.2026
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [ ] Ein UI für das Objekt erstellen.
+- [ ] Die Animation für das Objekt erstellen.
+- [ ] Die Slotmachine mit den anderen Mods zusammenarbeitet.
 
 #### Tagesreflexion
 <!--
@@ -169,7 +194,6 @@ Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
 ...Text...
-
 
 ## Lernperiode Reflexion
 <!--
