@@ -183,7 +183,8 @@ Beispiele:
 
 - [ ] Ein UI für das Objekt erstellen.
 - [ ] Die Animation für das Objekt erstellen.
-- [ ] Die Slotmachine mit den anderen Mods zusammenarbeitet.
+- [X] Die Slotmachine mit den anderen Mods zusammenarbeitet.
+- [ ] Auf meinem Server Proxmox aufsetzen.
 
 #### Tagesreflexion
 <!--
