@@ -184,7 +184,32 @@ Beispiele:
 - [ ] Ein UI für das Objekt erstellen.
 - [ ] Die Animation für das Objekt erstellen.
 - [X] Die Slotmachine mit den anderen Mods zusammenarbeitet.
-- [ ] Auf meinem Server Proxmox aufsetzen.
+- [X] Auf meinem Server Proxmox aufsetzen.
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+
+Die Slotmachine funktioniert und Arbeitet mit den Mods zusammen(die Mods canceln sich nicht gegenseitig aus)es muss einfach noch eine UI haben die ich noch programmieren muss. Ich habe heute mein Homelab mitgenommen und Proxmox drauf installiert. Ich muss noch alles konfigurieren und schauen dass das Teil Netz bekommt.
+
+### Planung 04.12.2026
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [ ] Ein UI für die Slotmachine erstellen.
+- [ ] Die Animation für die Slotmachine erstellen.
+- [ ] ...
 
 #### Tagesreflexion
 <!--
