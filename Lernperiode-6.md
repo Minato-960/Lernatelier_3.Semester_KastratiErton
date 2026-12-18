@@ -207,7 +207,7 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Ein UI für die Slotmachine erstellen.
+- [X] Ein UI für die Slotmachine erstellen.
 - [ ] Die Animation für die Slotmachine erstellen.
 - [ ] ...
 
@@ -219,7 +219,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Text...
+Ich habe das GUI angefangen aber nicht fertig, dafür braucht es für mich länger als geplant.
 
 ### Planung 11.12.2026
 <!--
@@ -232,7 +232,32 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Ein UI für die Slotmachine erstellen.
+- [X] Im Java Tutorial weitergearbeitet.
+- [ ] Die Animation für die Slotmachine erstellen.
+- [ ] ...
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+
+Ich habe im Java Tutorial weitergearbeitet und das neu gelernte im GUI für die Slotmachine verwendet.
+
+### Planung 18.12.2026
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [X] Im Java Tutorial weitergearbeitet.
 - [ ] Die Animation für die Slotmachine erstellen.
 - [ ] ...
 
