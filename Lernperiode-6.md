@@ -259,7 +259,7 @@ Beispiele:
 
 - [X] Im Java Tutorial weitergearbeitet.
 - [ ] Die Animation für die Slotmachine erstellen.
-- [ ] ...
+- [X] An der GUI arbeiten.
 
 #### Tagesreflexion
 <!--
@@ -269,7 +269,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Text...
+Ich habe heute am Java Tutorial weitergearbeitet, spezifisch an einem Video für die GUI habe ich mehr dran gearbeitet um meine GUI für die Slotmachine richtig zu machen.
 
 ## Lernperiode Reflexion
 <!--
@@ -280,4 +280,4 @@ Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
-...Ihr Text...
+Ich habe in dieser Lernperiode vieles dazugelernt und auch vieles neu gelernt. An C++ habe ich am Anfang der Lernperiode gearbeitet, es jedoch bis zum Schluss nicht ganz zu Ende gebracht. Während der Lernperiode habe ich ausserdem mit einem Klassenkameraden ein Minecraft-Projekt angefangen; wir haben uns für eine Casino-Mod entschieden. Ich habe es geschafft, die Lernperiode grösstenteils sauber zu führen, jedoch bin ich am Ende ein bisschen faul geworden und habe sie etwas vernachlässigt. Mit meiner Leistung bin ich insgesamt zufrieden, möchte aber in der nächsten Lernperiode noch besser werden. Aus dieser Zeit nehme ich vor allem das Wissen über Java mit sowie die Erfahrung, wie man Mods für Minecraft erstellt und funktionsfähige, komplexere Dinge programmiert.
